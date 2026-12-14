@@ -4,14 +4,14 @@
   <title>F-Droid Updates: chat.simplex.app</title>
   <link>https://f-droid.org/packages/chat.simplex.app/</link>
   <description>RSS feed for chat.simplex.app updates on F-Droid</description>
-  <lastBuildDate>Sun, 13 Dec 2026 10:41:04 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 11:24:56 GMT</lastBuildDate>
   <item>
-    <title>Version 7.1.6 (Code: 402)</title>
+    <title>Version 7.1.7 (Code: 404)</title>
     <link>https://f-droid.org/packages/chat.simplex.app/</link>
-    <enclosure url="https://f-droid.org/repo/chat.simplex.app_402.apk" length="1" type="application/vnd.android.package-archive" />
-    <guid>https://f-droid.org/packages/chat.simplex.app/#7.1.6</guid>
-    <pubDate>Sun, 13 Dec 2026 10:41:04 GMT</pubDate>
-    <description>New version 7.1.6 released for chat.simplex.app. Direct download: https://f-droid.org/repo/chat.simplex.app_402.apk</description>
+    <enclosure url="https://f-droid.org/repo/chat.simplex.app_404.apk" length="1" type="application/vnd.android.package-archive" />
+    <guid>https://f-droid.org/packages/chat.simplex.app/#7.1.7</guid>
+    <pubDate>Mon, 14 Dec 2026 11:24:56 GMT</pubDate>
+    <description>New version 7.1.7 released for chat.simplex.app. Direct download: https://f-droid.org/repo/chat.simplex.app_404.apk</description>
   </item>
 </channel>
 </rss>
