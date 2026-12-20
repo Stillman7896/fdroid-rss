@@ -4,13 +4,13 @@
   <title>F-Droid Updates: io.element.android.x</title>
   <link>https://f-droid.org/packages/io.element.android.x/</link>
   <description>RSS feed for io.element.android.x updates on F-Droid</description>
-  <lastBuildDate>Sat, 19 Dec 2026 02:58:41 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 02:43:51 GMT</lastBuildDate>
   <item>
     <title>Version 26.12.0 (Code: 202612004)</title>
     <link>https://f-droid.org/packages/io.element.android.x/</link>
     <enclosure url="https://f-droid.org/repo/io.element.android.x_202612004.apk" length="1" type="application/vnd.android.package-archive" />
     <guid>https://f-droid.org/packages/io.element.android.x/#26.12.0</guid>
-    <pubDate>Sat, 19 Dec 2026 02:58:41 GMT</pubDate>
+    <pubDate>Sun, 20 Dec 2026 02:43:51 GMT</pubDate>
     <description>New version 26.12.0 released for io.element.android.x. Direct download: https://f-droid.org/repo/io.element.android.x_202612004.apk</description>
   </item>
 </channel>
